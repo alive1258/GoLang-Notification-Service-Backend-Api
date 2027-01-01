@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS suppression_lists;
+DROP TABLE IF EXISTS outbox_events;
+DROP TABLE IF EXISTS notification_events;
+DROP TABLE IF EXISTS notification_attempts;
+DROP TABLE IF EXISTS notification_jobs;
+DROP TABLE IF EXISTS notifications;
+DROP TABLE IF EXISTS template_versions;
+DROP TABLE IF EXISTS notification_templates;
+DROP TABLE IF EXISTS notification_preferences;
+DROP TABLE IF EXISTS devices;
+DROP TABLE IF EXISTS api_keys;
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS organizations;
